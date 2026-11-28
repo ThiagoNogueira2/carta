@@ -63,7 +63,7 @@ export default function App() {
           <div className="video-shade" />
 
           <div className="safe landing-content">
-            <p className="eyebrow">Formatura · Fisioterapia</p>
+            <p className="eyebrow landing-eyebrow">Formatura · Fisioterapia</p>
             <div className="hero">
               <h1>
                 Alanna

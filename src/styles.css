@@ -99,11 +99,17 @@ button {
   text-transform: uppercase;
 }
 
+.landing-eyebrow {
+  padding-top: 0.75rem;
+}
+
 .hero {
   display: flex;
+  width: 100%;
   flex-direction: column;
   align-items: center;
   gap: 1.5rem;
+  transform: translateY(-1.5rem);
 }
 
 .hero h1 {
@@ -115,6 +121,7 @@ button {
 }
 
 .open-button {
+  width: min(100%, 22rem);
   min-height: 3.5rem;
   padding: 0 2rem;
   border: 1px solid oklch(0.8 0.11 85 / 60%);
